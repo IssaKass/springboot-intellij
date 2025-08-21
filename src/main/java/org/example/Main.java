@@ -27,7 +27,8 @@ public class Main {
         return List.of(
                 new User(1, "Anastasiya Yue"),
                 new User(2, "Tun Khaled"),
-                new User(3, "Ali Dominguez")
+                new User(3, "Ali Dominguez"),
+                new User(4,"Min de Sousa")
         );
     }
 
